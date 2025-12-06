@@ -1,0 +1,99 @@
+:root {
+  --verde-escuro: #006400;
+  --verde-claro: #3cb371;
+  --bege-suave: #fafaf0;
+  --branco-puro: #ffffff;
+  --texto-escuro: #333333;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bege-suave);
+  color: var(--texto-escuro);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+main {
+  padding: 20px;
+}
+
+#maquete-geotermica {
+  background-color: var(--branco-puro);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+#maquete-geotermica h2 {
+  text-align: center;
+  color: var(--verde-escuro);
+  margin-bottom: 25px;
+  border-bottom: 2px solid var(--verde-claro);
+  padding-bottom: 8px;
+  font-size: 1.8em;
+}
+
+.modelo-sketchfab-container {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+
+  padding-bottom: 75%;
+  height: 0;
+  overflow: hidden;
+
+  border: 3px solid var(--verde-claro);
+  border-radius: 10px;
+}
+
+.modelo-sketchfab-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.modelo-sketchfab-container figcaption {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: var(--texto-escuro);
+  text-align: center;
+}
+
+.modelo-sketchfab-container figcaption a {
+  color: var(--verde-escuro);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 10px;
+  }
+
+  #maquete-geotermica {
+    padding: 15px 5px;
+  }
+
+  .modelo-sketchfab-container {
+    width: 98%;
+    margin: 10px auto;
+
+    padding-bottom: 90%;
+  }
+
+  #maquete-geotermica h2 {
+    font-size: 1.4em;
+  }
+
+  .modelo-sketchfab-container figcaption {
+    font-size: 0.75em;
+  }
+}

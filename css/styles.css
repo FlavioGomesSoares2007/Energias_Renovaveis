@@ -1,0 +1,186 @@
+:root {
+  --verde-escuro: #006400;
+  --verde-claro: #3cb371;
+  --bege-suave: #fafaf0;
+  --branco-puro: #ffffff;
+  --texto-escuro: #333333;
+  --sombra-leve: rgba(0, 0, 0, 0.05);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bege-suave);
+  color: var(--texto-escuro);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+
+  overflow-x: hidden;
+}
+
+header {
+  background-color: var(--verde-escuro);
+  color: var(--branco-puro);
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+  background-color: var(--branco-puro);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px var(--sombra-leve);
+}
+
+#beneficios {
+  background-color: var(--bege-suave);
+  border-left: 5px solid var(--verde-claro);
+  padding: 15px;
+}
+
+h2 {
+  color: var(--verde-escuro);
+  border-bottom: 1px solid var(--verde-claro);
+  padding-bottom: 5px;
+}
+
+.modelo-sketchfab-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.modelo-sketchfab-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 8px;
+}
+
+#energias {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 15px 0;
+}
+
+.energia {
+  flex: 0 0 220px;
+  min-width: 200px;
+
+  height: auto;
+  background-color: var(--bege-suave);
+  border: 2px solid var(--verde-claro);
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px var(--sombra-leve);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.energia img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.energia h3 {
+  color: var(--verde-escuro);
+  font-size: 1.1em;
+  margin: 5px 0;
+  flex-shrink: 0;
+}
+
+.energia p {
+  font-size: 0.85em;
+  flex-grow: 1;
+  margin-top: 5px;
+}
+.energia a {
+  text-decoration: none;
+  color: var(--bege-suave);
+  font-weight: bold;
+  margin-top: 10px;
+  background-color: var(--verde-escuro);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+#energias::-webkit-scrollbar {
+  display: none;
+}
+#energias {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+#perguntas a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: var(--verde-escuro);
+  color: var(--branco-puro);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 10px;
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  #energias {
+    padding: 10px 0;
+    gap: 10px;
+  }
+
+  .energia {
+    flex: 0 0 45vw;
+    min-width: 180px;
+    padding: 8px;
+  }
+
+  .energia img {
+    height: 100px;
+  }
+
+  .energia h3 {
+    font-size: 1em;
+  }
+
+  .energia p {
+    font-size: 0.8em;
+  }
+}
